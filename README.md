@@ -33,3 +33,7 @@ My solutions to the kata below, in JavaScript.
 - [TheHashtagGenerator](JavaScript/TheHashtagGenerator.js)
 - [VowelCount](JavaScript/VowelCount.js)
 - [Will you make it](JavaScript/Will_you_make_it.js)
+
+## License
+
+My solutions are under the [MIT](LICENSE) license. The problem statements belong to Codewars.
